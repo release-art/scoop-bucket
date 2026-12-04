@@ -1,13 +1,13 @@
 {
-    "version": "0.5.0",
+    "version": "0.5.1",
     "description": "Terraform/OpenTofu wrapper with one slot per tfvars environment",
     "homepage": "https://github.com/release-art/tf-project",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/release-art/tf-project/releases/download/v0.5.0/tf-project-0.5.0-x86_64-pc-windows-msvc.zip",
-            "hash": "1fe955465c61b8e35f9d8c7f56129557495f2c2a6b7f7fbb78be512165edb14d",
-            "extract_dir": "tf-project-0.5.0-x86_64-pc-windows-msvc"
+            "url": "https://github.com/release-art/tf-project/releases/download/v0.5.1/tf-project-0.5.1-x86_64-pc-windows-msvc.zip",
+            "hash": "bdda84e1be5ca7346fa051eb71d007f02afd0e1e0b1de9f283875431cbb66696",
+            "extract_dir": "tf-project-0.5.1-x86_64-pc-windows-msvc"
         }
     },
     "bin": [
